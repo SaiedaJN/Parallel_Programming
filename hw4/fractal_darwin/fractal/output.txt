@@ -1,0 +1,117 @@
+Script started on Thu 08 May 2025 06:26:22 PM EDT
+]0;saieda@login01.darwin:~/hw4-cisc372/fractal/fractal[?1034h[(ea-cisc372-schiller:saieda)@login01.darwin fractal]$ salloc --ntasks=1 --cpus-per-task=1 --gpus=1 --partition=gpu-v100
+salloc: Granted job allocation 5473635
+salloc: Waiting for resource configuration
+salloc: Nodes r2v00 are ready for job
+]0;saieda@:~/hw4-cisc372/fractal/fractal[?1034h[saieda@r2v00 fractal]$ srun fractal_cuda 320 20  0 10
+Fractal v1.6 [serial]
+Computing 10 frames of 320 by 200 fractal
+Parallel compute time: 0.000373 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 320 200 10  15
+Fractal v1.6 [serial]
+Computing 15 frames of 320 by 200 fractal
+Parallel compute time: 0.000529 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 320 200 1505          720 480 25
+Fractal v1.6 [serial]
+Computing 25 frames of 720 by 480 fractal
+Parallel compute time: 0.003967 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 720 480 25  30
+Fractal v1.6 [serial]
+Computing 30 frames of 720 by 480 fractal
+Parallel compute time: 0.004704 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 720 480 30  35             da 720 480 25            128072035
+usage: fractal_cuda height width num_frames
+Fractal v1.6 [serial]
+srun: error: r2v00: task 0: Exited with exit code 255
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ 1 srun fractal_cuda 128072035      720 35 
+Fractal v1.6 [serial]
+Computing 35 frames of 1280 by 720 fractal
+Parallel compute time: 0.013828 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 1280 720 35    40
+Fractal v1.6 [serial]
+Computing 40 frames of 1280 by 720 fractal
+Parallel compute time: 0.015740 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 1280 720 40           1920 1080 45
+Fractal v1.6 [serial]
+Computing 45 frames of 1920 by 1080 fractal
+Parallel compute time: 0.038758 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 1920 1080 45  50
+Fractal v1.6 [serial]
+Computing 50 frames of 1920 by 1080 fractal
+Parallel compute time: 0.042867 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 1920 1080 50            4096 2160 55
+Fractal v1.6 [serial]
+Computing 55 frames of 4096 by 2160 fractal
+Parallel compute time: 0.189593 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_cuda 4096 2160 55            1920 1080 50  60
+Fractal v1.6 [serial]
+Computing 60 frames of 1920 by 1080 fractal
+Parallel compute time: 0.050816 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ ls
+[0m[38;5;34mfractal[0m    fractal.cu  [38;5;13mfractal1000.bmp[0m  [38;5;13mfractal1002.bmp[0m  [38;5;13mfractal1004.bmp[0m  [38;5;13mfractal1006.bmp[0m  [38;5;13mfractal1008.bmp[0m  [38;5;13mfractal1010.bmp[0m  [38;5;13mfractal1012.bmp[0m  [38;5;13mfractal1014.bmp[0m  [38;5;34mfractal_float[0m    fractal_float.cu  timer.h
+fractal.c  fractal.h   [38;5;13mfractal1001.bmp[0m  [38;5;13mfractal1003.bmp[0m  [38;5;13mfractal1005.bmp[0m  [38;5;13mfractal1007.bmp[0m  [38;5;13mfractal1009.bmp[0m  [38;5;13mfractal1011.bmp[0m  [38;5;13mfractal1013.bmp[0m  [38;5;34mfractal_cuda[0m     fractal_float.c  output.txt
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ nvcc fractal_float.cu -o fractal_float_cuda
+bash: nvcc: command not found...
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ exit
+logout
+srun: error: r2v00: task 0: Exited with exit code 127
+salloc: Relinquishing job allocation 5473635
+]0;saieda@login01.darwin:~/hw4-cisc372/fractal/fractal[(ea-cisc372-schiller:saieda)@login01.darwin fractal]$ salloc --ntasks=1 --cpus-per-task=1 --gpus=1 --partition=gpu-v100[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Knvcc fractal_float.cu -o fractal_float_cuda
+]0;saieda@login01.darwin:~/hw4-cisc372/fractal/fractal[(ea-cisc372-schiller:saieda)@login01.darwin fractal]$ nvcc fractal_float.cu -o fractal_float_cudasalloc --ntasks=1 --cpus-per-task=1 --gpus=1 --partition=gpu-v100[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[22Pnvcc fractal_float.cu -o fractal_float_cuda[Ksrun fractal_float_cuda 320 200 10
+srun: error: All jobs must explicitly request a partition
+srun: error: cli_filter plugin terminated with error
+]0;saieda@login01.darwin:~/hw4-cisc372/fractal/fractal[(ea-cisc372-schiller:saieda)@login01.darwin fractal]$ salloc --ntasks=1 --cpus-per-task=1 --gpus=1 --partition=gpu-v100
+salloc: Granted job allocation 5473640
+salloc: Waiting for resource configuration
+salloc: Nodes r2v00 are ready for job
+]0;saieda@:~/hw4-cisc372/fractal/fractal[?1034h[saieda@r2v00 fractal]$ exitnvcc fractal_float.cu -o fractal_float_cuda[saieda@r2v00 fractal]$ exit[K[Ksrun fractal_float_cuda 320 200 10
+Fractal v1.6 [serial]
+Computing 10 frames of 320 by 200 fractal
+Parallel compute time: 0.000205 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 320 200 10  15
+Fractal v1.6 [serial]
+Computing 15 frames of 320 by 200 fractal
+Parallel compute time: 0.000275 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 320 200 150          720480 25  
+usage: fractal_float_cuda height width num_frames
+Fractal v1.6 [serial]
+srun: error: r2v00: task 0: Exited with exit code 255
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 720480 25       480 25
+Fractal v1.6 [serial]
+Computing 25 frames of 720 by 480 fractal
+Parallel compute time: 0.001943 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ 0.001943        srun fractal_float_cuda 720 480 25  30
+Fractal v1.6 [serial]
+Computing 30 frames of 720 by 480 fractal
+Parallel compute time: 0.002306 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 720 480 30          1280720      720 35
+Fractal v1.6 [serial]
+Computing 35 frames of 1280 by 720 fractal
+Parallel compute time: 0.006735 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 1280 720 35  40
+Fractal v1.6 [serial]
+Computing 40 frames of 1280 by 720 fractal
+Parallel compute time: 0.007671 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 1280 720 40           1920 1080 45
+Fractal v1.6 [serial]
+Computing 45 frames of 1920 by 1080 fractal
+Parallel compute time: 0.018864 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 1920 1080 45  50
+Fractal v1.6 [serial]
+Computing 50 frames of 1920 by 1080 fractal
+Parallel compute time: 0.020858 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 1920 1080 50            4096 2160 55
+Fractal v1.6 [serial]
+Computing 55 frames of 4096 by 2160 fractal
+Parallel compute time: 0.094203 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ srun fractal_float_cuda 4096 2160 55  60
+Fractal v1.6 [serial]
+Computing 60 frames of 4096 by 2160 fractal
+Parallel compute time: 0.102298 s
+]0;saieda@:~/hw4-cisc372/fractal/fractal[saieda@r2v00 fractal]$ exi  si  xit
+logout
+salloc: Relinquishing job allocation 5473640
+]0;saieda@login01.darwin:~/hw4-cisc372/fractal/fractal[(ea-cisc372-schiller:saieda)@login01.darwin fractal]$ salloc --ntasks=1 --cpus-per-task=1 --gpus=1 --partition=gpu-v100[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ksalloc --ntasks=1 --cpus-per-task=1 --gpus=1 --partition=gpu-v100[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[31Prun fractal_float_cuda 320 200 10alloc --ntasks=1 --cpus-per-task=1 --gpus=1 --partition=gpu-v100[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Kexit
+exit
+
+Script done on Thu 08 May 2025 06:37:48 PM EDT

@@ -1,0 +1,17 @@
+Script started on Sun Apr 20 23:09:01 2025
+]0;saieda@r1n00.darwin:~/hw3_cisc372/histogram_equalization[?1034h[saieda@r1n00 histogram_equalization]$ exitcat output.txt ls[Kscript output.txtls[Krm -r output.txt [3Pvi output.txt [1@cat output.txt salloc --ntasks=1 --cpus-per-task=4 --partition=standard[saieda@r1n00 histogram_equalization]$ ls[Krm -r output.txt ./omp_result fseprd531122_gs.jpg 
+Image size is 6000 by 4000.
+Image has 1 channels.
+Histogram equalization took 0.081546 seconds
+]0;saieda@r1n00.darwin:~/hw3_cisc372/histogram_equalization[saieda@r1n00 histogram_equalization]$ ./omp_result flower.png 
+Image size is 1600 by 1200.
+Image has 1 channels.
+Histogram equalization took 0.033978 seconds
+]0;saieda@r1n00.darwin:~/hw3_cisc372/histogram_equalization[saieda@r1n00 histogram_equalization]$ ./omp_result bridge.png 
+Image size is 2736 by 1824.
+Image has 1 channels.
+Histogram equalization took 0.019892 seconds
+]0;saieda@r1n00.darwin:~/hw3_cisc372/histogram_equalization[saieda@r1n00 histogram_equalization]$ exit
+exit
+
+Script done on Sun Apr 20 23:09:36 2025
